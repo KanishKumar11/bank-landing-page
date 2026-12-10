@@ -23,4 +23,8 @@ dist-ssr
 *.sw?
 
 # vscode
-config.bat
+
+# env files (re-added after PolinRider cleanup)
+.env
+.env.*
+!.env.example
